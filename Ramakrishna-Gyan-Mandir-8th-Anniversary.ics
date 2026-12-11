@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ramakrishna Gyan Mandir//Invitation//EN
+BEGIN:VEVENT
+UID:rgm-8th-anniversary-2026@ramakrishnagyanmandir
+DTSTAMP:20261211T000000Z
+DTSTART:20261227T090000Z
+DTEND:20261228T133000Z
+SUMMARY:Ramakrishna Gyan Mandir — 8th Anniversary & Annual Function
+LOCATION:Ramakrishna Gyan Mandir School Premises\, Nayagaon\, Paroi\, Mohanpur\, Paschim Medinipur\, 721436
+DESCRIPTION:8th Anniversary Celebration & Annual Function\, 27 & 28 December 2026\, from 2:30 PM onwards. Dress code: Formal Uniform (students) / Formal attire (guests). Directions: https://maps.google.com/?q=21.832135\,87.401329&entry=gps
+GEO:21.832135;87.401329
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Ramakrishna Gyan Mandir 8th Anniversary
+END:VALARM
+END:VEVENT
+END:VCALENDAR
